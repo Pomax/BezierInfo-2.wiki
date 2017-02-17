@@ -10,7 +10,7 @@ Localizing content for the Primer is relatively straight forward, and involves e
 
 ## Typographic conventions
 
-- Don't use spaces or the like to make text "look right" - the fonts for each locale and the presentation CSS will take care of getting the spacing right (and in cases where this is insufficient, custom JavaScript per locale can be used to ensure moderately decent presentation until the CSS specification catches up)
+- Don't use spaces or the like to make text "look right" - we'll use appropriate fonts and presentation CSS for each locale to take care of getting the spacing right (in cases where this is insufficient, custom per-locale JavaScript can be written to ensure moderately decent presentation until browser-supported OpenType and the CSS specifications catch up)
 
 ## Conventions for specific locales
 
