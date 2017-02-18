@@ -22,7 +22,7 @@ Add an entry for your own `locale-LANGUAGE` code to the locales list in the `con
 
 ### English
 
-English content uses British spelling. There is an en-GB; there will not be an en-US.
+English content uses British spelling. There is an en-GB, which also acts as default locale, and there will not be an en-US. I don't see a reason to have multiple localizations for mutually intelligible versions of English. If, however, you want to help localize the content to a specific English-derived creole language, that's totally awesome and I highly encourage you to submit your PRs!
 
 ### Japanese
 
