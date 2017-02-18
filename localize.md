@@ -8,6 +8,12 @@ Localizing content for the Primer is relatively straight forward, and involves e
 4. Translate the English content to your locale
 5. Form a PR to the Pomax/BezierInfo-2 repository for any translated files you make in this way.
 
+## Localize the Localizer!
+
+Don't forget to localize the localize switcher code, too, found over at [`components/localized/LocaleSwitcher/`](https://github.com/Pomax/BezierInfo-2/tree/master/components/localized/LocaleSwitcher).
+
+Add an entry for your own `locale-LANGUAGE` code to the locales list in the `content.en-GB.md` file, as well as any other `content.{localeCode}.md` file you find in this directory, so that people will be able to switch to your reading the primer in your language.
+
 ## Typographic conventions
 
 - Don't use spaces or the like to make text "look right" - we'll use appropriate fonts and presentation CSS for each locale to take care of getting the spacing right (in cases where this is insufficient, custom per-locale JavaScript can be written to ensure moderately decent presentation until browser-supported OpenType and the CSS specifications catch up)
