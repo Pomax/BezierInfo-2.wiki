@@ -1,6 +1,6 @@
 # Localization
 
-Localizing content for the Primer is relatively straight forward, and involves editing content as [markdown]() with some extra bits to allow for LaTeX, certain JXS tags, and special `<div className="..."> ... </div>` code.
+Localizing content for the Primer is relatively straight forward, and involves editing content as [markdown](https://guides.github.com/features/mastering-markdown/) with some extra bits to allow for LaTeX, certain JXS tags, and special `<div className="..."> ... </div>` code.
 
 1. fork the project
 2. Each section directory in the `./components/sections/` directory contains a `content.en-GB.md` file which acts as master English document
