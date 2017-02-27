@@ -4,7 +4,7 @@ Localizing content for the Primer is relatively straight forward, and involves e
 
 1. fork [the project](https://github.com/Pomax/BezierInfo-2),
 2. Each section directory in the `./components/sections/` directory contains a `content.en-GB.md` file which acts as master English document,
-3. create a file called `content.{locale code}.md` in the same directory for your locale and language (for instance, Japanese is `content.ja-JP.md`, Chinese is `content.zh-CN.md`, etc.)
+3. create a file called `content.{locale code}.md` in the same directory for your locale and language, using as fully qualified [LCID code](http://www.science.co.il/Language/Locale-codes.php) as possible (for instance, Japanese is `content.ja-JP.md`, Simplified Chinese is `content.zh-CN.md`, etc.)
 4. Translate the English content to your locale!
 5. Form a PR to the Pomax/BezierInfo-2 repository for any translated files you make in this way.
 
