@@ -2,7 +2,7 @@
 
 Localizing content for the Primer is relatively straight forward, and involves editing content as [markdown](https://guides.github.com/features/mastering-markdown/) with some extra bits to allow for LaTeX, certain JXS tags, and special `<div className="..."> ... </div>` code.
 
-1. fork the project,
+1. fork [the project](https://github.com/Pomax/BezierInfo-2),
 2. Each section directory in the `./components/sections/` directory contains a `content.en-GB.md` file which acts as master English document,
 3. create a file called `content.{locale code}.md` in the same directory for your locale and language (for instance, Japanese is `content.ja-JP.md`, Chinese is `content.zh-CN.md`, etc.)
 4. Translate the English content to your locale!
