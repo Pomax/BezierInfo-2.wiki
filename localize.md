@@ -26,12 +26,8 @@ English content uses British spelling. There is an en-GB, which also acts as def
 
 ### Japanese
 
-- no specific policies (yet)
+- no specific policies atm.
 
-### Chinese (traditional)
+### Chinese (mainland)
 
-- no specific policies (yet)
-
-### Chinese (simplified)
-
-- no specific policies (yet)
+- no specific policies atm.
