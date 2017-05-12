@@ -14,7 +14,7 @@ Don't forget to localize the localize switcher code, too, found over at [`compon
 
 Add an entry for your own `locale-LANGUAGE` code to the locales list in the `content.en-GB.md` file, as well as any other `content.{localeCode}.md` file you find in this directory, so that people will be able to switch to your reading the primer in your language. Then add your own `content.{your locale}.md` similar to how all the other content gets localized so that people can see the locale switcher in your language.
 
-## Localization questions
+## Quesions about Localizing?
 
 Please can ask any questions relating to localization on the [github issue tracker](https://github.com/Pomax/BezierInfo-2/issues), so that there is a record of the discussion. This keeps all the information in a single, easily found, place where anyone who is interested in localizing the content can look to see if their own question(s) were already covered.
 
