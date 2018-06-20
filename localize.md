@@ -16,7 +16,7 @@ Add an entry for your own `locale-LANGUAGE` code to the locales list in the `con
 
 ## Questions about Localizing?
 
-Please can ask any questions relating to localization on the [github issue tracker](https://github.com/Pomax/BezierInfo-2/issues), so that there is a record of the discussion. This keeps all the information in a single, easily found, place where anyone who is interested in localizing the content can look to see if their own question(s) were already covered.
+Please ask any questions relating to localization on the [github issue tracker](https://github.com/Pomax/BezierInfo-2/issues), so that there is a record of the discussion. This keeps all the information in a single, easily found, place where anyone who is interested in localizing the content can look to see if their own question(s) were already covered.
 
 ## Typographic conventions
 
