@@ -10,7 +10,7 @@ Localizing content for the Primer is relatively straight forward, and involves e
 
 ## Localize the templating strings
 
-Don't forget to also localize the templating strings in [`locale-strings.js`](https://github.com/Pomax/BezierInfo-2/tree/pure-html/src/locale-strings.js).
+Don't forget to also localize the templating strings in [`locale-strings.js`](https://github.com/Pomax/BezierInfo-2/tree/master/src/locale-strings.js).
 
 ## Questions about Localizing?
 
