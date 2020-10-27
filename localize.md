@@ -12,6 +12,35 @@ Localizing content for the Primer is relatively straight forward, and involves e
 
 Don't forget to also localize the templating strings in [`locale-strings.js`](https://github.com/Pomax/BezierInfo-2/tree/master/src/locale-strings.js).
 
+## Add a CSS font stack for your language
+
+Some locales can use the same fonts that English uses, while others do not: to deal with this, the [style.css](https://github.com/Pomax/BezierInfo-2/tree/master/docs/style.css) file starts with a series of fontstack instructions for the various locales. Try to see if your content looks right with the same stack of English:
+
+```css
+:root[lang="en-GB"],
+:root[lang="your-CODE"] {
+  font-family: "Museo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+}
+```
+
+If it doesn't, you can make a new entry:
+
+```
+:root[lang="en-GB] {
+  ...
+}
+
+...
+
+:root[lang="your-CODE"] {
+  font-family: "...", ..., Helvetica, Arial, sans-serif;
+  font-size: ??px;
+}
+```
+
+The last three entries always need to be there as "absolute last fallbacks", but you can use any other websafe font, as well as any font that can be found on Google Webfonts: if you do use one of those, you will also have to make sure to update the [index.template.html](https://github.com/Pomax/BezierInfo-2/blob/master/src/html/index.template.html) file so that it loads that font in the `<head>` section.
+
 ## Questions about Localizing?
 
 Please ask any questions relating to localization on the [github issue tracker](https://github.com/Pomax/BezierInfo-2/issues), so that there is a record of the discussion. This keeps all the information in a single, easily found place, where anyone who is interested in localizing the content can look to see if their own question(s) were already covered.
