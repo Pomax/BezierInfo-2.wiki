@@ -1,0 +1,1 @@
+Please see [Help localize the Primer on Bezier Curves](../Help localize the Primer on Bezier Curves)
