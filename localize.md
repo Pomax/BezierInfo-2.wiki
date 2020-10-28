@@ -16,32 +16,43 @@ Don't forget to also localize the templating strings in [`locale-strings.js`](ht
 
 If you're contributing a completely new language, rather than translating an untranslated chapter for a language that is already partially translated, you will need to add a locale entry to the site CSS, too.
 
-Some locales can use the same fonts that English uses, while others do not: to deal with this, the [style.css](https://github.com/Pomax/BezierInfo-2/tree/master/docs/style.css) file starts with a series of font stack instructions for the various locales. Try to see if your content looks right with the same stack of English:
+Now, you don't _have_ to do this yourself, feel free to ask me to do this for you instead if you just want to focus on localizing text, but if you feel up to the challenge... some locales can use the same fonts that English uses, while others do not: to deal with this, there is a dedicated [fonts.html](https://github.com/Pomax/BezierInfo-2/tree/master/src/html/fragments/fonts.html) fragment that contains the font family information for each locale. See if your locale looks right without update that: if it does, hurray! You're done with the CSS part!
 
-```css
-:root[lang="en-GB"],
-:root[lang="your-CODE"] {
-  font-family: "Museo", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 18px;
-}
-```
-
-If it doesn't, you can make a new entry:
+If it doesn't look right, you can make a new entry for your locale:
 
 ```
-:root[lang="en-GB] {
-  ...
-}
+...
+{% elif locale == "your-LOCALE" %}
+
+    :root[lang="{{ locale }}"] {
+      font-family: ..., Helvetica, Arial, sans-serif;
+      font-size: ...;
+    }
 
 ...
-
-:root[lang="your-CODE"] {
-  font-family: "...", ..., Helvetica, Arial, sans-serif;
-  font-size: ??px;
-}
 ```
 
-The last three entries always need to be there as "absolutely last fallbacks", but you can use any other web-safe font, as well as any font that can be found on Google Webfonts: if you do use one of those, you will also have to make sure to update the [index.template.html](https://github.com/Pomax/BezierInfo-2/blob/master/src/html/index.template.html) file so that it loads that font in the `<head>` section.
+The last three entries always need to be there as "absolutely last fallbacks", but you can use any other web-safe font, as well as any font that may legally be used as self-hosted webfont: if you do use one of those, put the font in the `./docs/fonts` directory and create a `@font-face` rule for it:
+
+```
+...
+{% elif locale == "your-LOCALE" %}
+
+    @font-face {
+      font-family: "My Font Name";
+      src: url(./fonts/my-font-name.woff) format("WOFF");
+    }
+
+    :root[lang="{{ locale }}"] {
+      font-family: "My Font Name", ..., Helvetica, Arial, sans-serif;
+      font-size: ...;
+    }
+
+...
+```
+
+And you should be good to go. The one tricky part is to find a `font-size` that makes your chosen font similarly proportioned to the `en-GB` locale, so you'll want to play around with that a little.
+
 
 ## Questions about Localizing?
 
