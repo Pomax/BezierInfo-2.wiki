@@ -32,6 +32,8 @@ If it doesn't look right, you can make a new entry for your locale:
 ...
 ```
 
+(note that "your-LOCALE" should be your actual locale code, so if you're writing en-GB content, that would be `locale == "en-GB"`, etc.)
+
 The last three entries always need to be there as "absolutely last fallbacks", but you can use any other web-safe font, as well as any font that may legally be used as self-hosted webfont: if you do use one of those, put the font in the `./docs/fonts` directory and create a `@font-face` rule for it:
 
 ```
