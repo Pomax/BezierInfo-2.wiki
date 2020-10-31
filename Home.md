@@ -13,4 +13,4 @@ Once you have filed a PR, discussion of the code will happen in the form of pull
 
 ## Localization
 
-Click the following link for information on how to [[localize]] this primer.
+Click the following link for information on how to [[Help localize the Primer on Bezier Curves]] this primer.
